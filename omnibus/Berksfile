@@ -1,4 +1,0 @@
-source 'https://supermarket.chef.io'
-
-cookbook 'supermarket-builder',
-         path: File.expand_path("cookbooks/supermarket-builder", File.dirname(__FILE__))
