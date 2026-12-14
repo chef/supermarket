@@ -9,9 +9,12 @@ name: unit
     paths-ignore:
       - 'docs-chef-io'
 
+permissions:
+  contents: read
+
 jobs:
   supermarket:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     services:
       postgres:
@@ -53,7 +56,7 @@ jobs:
         working-directory: src/supermarket
 
   fieri:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     services:
       postgres:

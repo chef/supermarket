@@ -9,9 +9,12 @@ name: ctl-cookbook-testing
     paths-ignore:
       - 'docs-chef-io'
 
+permissions:
+  contents: read
+
 jobs:
   cookstyle:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v3
     - uses: ruby/setup-ruby@v1
@@ -24,7 +27,7 @@ jobs:
       run: bundle exec cookstyle cookbooks
       working-directory: omnibus
   chefspec:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v3
     - uses: ruby/setup-ruby@v1
