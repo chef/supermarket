@@ -9,6 +9,9 @@ name: unit
     paths-ignore:
       - 'docs-chef-io'
 
+permissions:
+  contents: read
+
 jobs:
   supermarket:
     runs-on: ubuntu-24.04

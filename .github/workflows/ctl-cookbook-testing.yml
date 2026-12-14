@@ -9,6 +9,9 @@ name: ctl-cookbook-testing
     paths-ignore:
       - 'docs-chef-io'
 
+permissions:
+  contents: read
+
 jobs:
   cookstyle:
     runs-on: ubuntu-24.04

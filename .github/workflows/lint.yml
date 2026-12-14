@@ -10,6 +10,9 @@ name: lint
       - 'docs-chef-io'
 
 
+permissions:
+  contents: read
+
 jobs:
   chefstyle-supermarket:
     runs-on: ubuntu-24.04
