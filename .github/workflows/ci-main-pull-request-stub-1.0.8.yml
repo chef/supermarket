@@ -7,9 +7,9 @@ name: CI Pull Request on Main Branch
 
 on:
   pull_request:
-    branches: [ main, sanjain/CHEF-46356/blackduck_integration, release/** ]
+    branches: [ main, release/** ]
   push:
-    branches: [ main, sanjain/CHEF-46356/blackduck_integration, release/** ]
+    branches: [ main, release/** ]
 
   workflow_dispatch:
 
