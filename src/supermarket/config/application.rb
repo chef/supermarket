@@ -29,6 +29,7 @@ module Supermarket
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 7.1
+    config.action_cable.mount_path = nil
     # This flag needs to be set to false from rails 6
     # onwards as we are currently not using cache versioning.
     config.active_record.cache_versioning = false
