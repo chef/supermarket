@@ -12,7 +12,7 @@ name: lint
 
 jobs:
   chefstyle-supermarket:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v3
     - uses: ruby/setup-ruby@v1
@@ -25,7 +25,7 @@ jobs:
       run: bundle exec chefstyle
       working-directory: src/supermarket
   chefstyle-fieri:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v3
     - uses: ruby/setup-ruby@v1
