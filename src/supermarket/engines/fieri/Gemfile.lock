@@ -189,8 +189,7 @@ GEM
     pry (0.15.2)
       coderay (~> 1.1)
       method_source (~> 1.0)
-    psych (5.5.1)
-      date
+    psych (4.0.6)
       stringio
     public_suffix (6.0.2)
     racc (1.8.1)
@@ -330,6 +329,7 @@ DEPENDENCIES
   mixlib-archive (>= 0.4, < 2.0)
   mixlib-shellout (~> 3.2)
   pry
+  psych (~> 4.0)
   resolv (>= 0.3.0)
   rspec-rails (~> 7.1)
   rubocop-rails

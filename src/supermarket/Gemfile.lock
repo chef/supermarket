@@ -650,8 +650,7 @@ GEM
       pry (>= 0.13, < 0.16)
     pry-rails (0.3.11)
       pry (>= 0.13.0)
-    psych (5.5.4)
-      date
+    psych (4.0.6)
       stringio
     public_suffix (6.0.2)
     puma (8.2.0)
@@ -1037,6 +1036,7 @@ DEPENDENCIES
   premailer-rails
   pry-byebug
   pry-rails
+  psych (~> 4.0)
   puma (>= 5.6.9)
   pundit
   rack (>= 2.2.14)
