@@ -624,9 +624,7 @@ GEM
     parslet (2.0.0)
     pastel (0.8.0)
       tty-color (~> 0.5)
-    pg (1.7.1-arm64-darwin)
-    pg (1.7.1-x86_64-darwin)
-    pg (1.7.1-x86_64-linux)
+    pg (1.7.1)
     pg_search (2.3.7)
       activerecord (>= 6.1)
       activesupport (>= 6.1)
@@ -892,6 +890,8 @@ GEM
     syslog-logger (1.6.8)
     terrapin (1.1.1)
       climate_control
+    terser (1.2.9)
+      execjs (>= 0.3.0, < 3)
     thor (1.4.0)
     tilt (2.10.0)
     time (0.5.0)
@@ -937,8 +937,6 @@ GEM
       concurrent-ruby (~> 1.0)
     tzinfo-data (1.2026.6)
       tzinfo (>= 1.0.0)
-    uglifier (4.2.1)
-      execjs (>= 0.3.0, < 3)
     unf_ext (0.0.8.2)
     unicode (0.4.4.5)
     unicode-display_width (2.6.0)
@@ -1066,9 +1064,9 @@ DEPENDENCIES
   spring
   spring-commands-rspec
   statsd-ruby
+  terser (~> 1.2)
   tomlrb
   tzinfo-data (~> 1.2022)
-  uglifier
   unicorn
   unicorn-rails
   utf8-cleaner
