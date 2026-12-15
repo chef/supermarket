@@ -2,7 +2,7 @@ require_relative "boot"
 require "dotenv"
 require "rails/all"
 
-Dotenv.overload(".env", ".env.#{Rails.env}").tap do |env|
+Dotenv.overload(".env").merge(Dotenv.overload(".env.#{Rails.env}")).tap do |env|
   if env.empty?
     raise "Cannot run Supermarket without a .env file."
   end
