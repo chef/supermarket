@@ -16,7 +16,14 @@ jobs:
   cookstyle:
     runs-on: ubuntu-24.04
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
+      with:
+        submodules: recursive
+        token: ${{ secrets.OMNIBUS_PRIVATE_REPOS_TOKEN }}
+    - name: configure access to private omnibus repositories
+      run: git config --global url."https://x-access-token:${OMNIBUS_PRIVATE_REPOS_TOKEN}@github.com/".insteadOf "https://github.com/"
+      env:
+        OMNIBUS_PRIVATE_REPOS_TOKEN: ${{ secrets.OMNIBUS_PRIVATE_REPOS_TOKEN }}
     - uses: ruby/setup-ruby@v1
       with:
         working-directory: omnibus
@@ -29,7 +36,14 @@ jobs:
   chefspec:
     runs-on: ubuntu-24.04
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
+      with:
+        submodules: recursive
+        token: ${{ secrets.OMNIBUS_PRIVATE_REPOS_TOKEN }}
+    - name: configure access to private omnibus repositories
+      run: git config --global url."https://x-access-token:${OMNIBUS_PRIVATE_REPOS_TOKEN}@github.com/".insteadOf "https://github.com/"
+      env:
+        OMNIBUS_PRIVATE_REPOS_TOKEN: ${{ secrets.OMNIBUS_PRIVATE_REPOS_TOKEN }}
     - uses: ruby/setup-ruby@v1
       with:
         # once we move the -ctl command to its own gemspec this can be changed back to omnibus like above

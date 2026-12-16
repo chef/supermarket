@@ -13,7 +13,7 @@ If you want to contribute to **Supermarket**, read the [contributor's workflow](
 
 If you have questions, feature ideas, or other suggestions, please [open a GitHub Issue](https://github.com/chef/supermarket/issues/new).
 
-This repository has the code for the **Supermarket** application and the omnibus definition used to build the `deb/rpm` packages. Other Supermarket related repositories are:
+This repository has the code for the **Supermarket** application. The omnibus definition used to build the `deb/rpm` packages lives in the private [chef/supermarket-omnibus-config](https://github.com/chef/supermarket-omnibus-config) repository and is included as the `omnibus` git submodule; run `git submodule update --init` (requires access to that repository) to check it out. Other Supermarket related repositories are:
 
 * [chef-cookbooks/supermarket-omnibus-cookbook](https://github.com/chef-cookbooks/supermarket-omnibus-cookbook): This cookbook is used to deploy Supermarket through the Supermarket omnibus package. For details on using this cookbook to install Supermarket omnibus, check out [this webinar by the Supermarket Engineering team](https://www.chef.io/webinars/?commid=164925).
 
