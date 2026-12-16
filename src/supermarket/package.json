@@ -15,7 +15,8 @@
   "overrides": {
     "sprockets-chain@0.0.16": {
       "hike": "1.0.x"
-    }
+    },
+    "strip-json-comments": "~5.0.3"
   },
   "dependencies": {
     "body-parser": "^1.20.9"
