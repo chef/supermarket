@@ -330,7 +330,7 @@ The JavaScript specs are run with [Karma](http://karma-runner.github.io) and use
 
 The specs live in `spec/javascripts`. Run `rake spec:javascripts` to run the specs, and `rake spec:javascripts:watch` to run them continuously and watch for changes.
 
-[Node.js](http://nodejs.org/) is required to run the JavaScript tests.
+[Node.js](http://nodejs.org/) 20.19 or later on Node 20, or 22.12 or later on Node 22 and newer, is required to run the JavaScript tests.
 
 ## Background Jobs
 

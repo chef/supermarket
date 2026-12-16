@@ -1,4 +1,4 @@
 [submodule "omnibus"]
 	path = omnibus
 	url = https://github.com/chef/supermarket-omnibus-config.git
-	branch = main
+	branch = CHEF-46319-tuxcare-ruby-patch-for-ruby-2-shell

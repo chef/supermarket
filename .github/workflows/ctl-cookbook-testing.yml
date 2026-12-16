@@ -30,7 +30,7 @@ jobs:
     - uses: ruby/setup-ruby@v1
       with:
         working-directory: omnibus
-        ruby-version: 3.1.5
+        ruby-version: 3.1.7
     # Not using bundler-cache: the cache would store private gem sources that
     # other refs, including fork PRs, could restore.
     - name: bundle install
@@ -58,7 +58,7 @@ jobs:
       with:
         # once we move the -ctl command to its own gemspec this can be changed back to omnibus like above
         working-directory: omnibus/cookbooks/omnibus-supermarket
-        ruby-version: 3.1.5
+        ruby-version: 3.1.7
     - name: bundle install
       run: bundle install --jobs 4
       working-directory: omnibus/cookbooks/omnibus-supermarket
