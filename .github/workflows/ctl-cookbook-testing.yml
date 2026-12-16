@@ -15,6 +15,9 @@ permissions:
 jobs:
   cookstyle:
     runs-on: ubuntu-24.04
+    # The omnibus submodule and its gems are private. Fork and Dependabot PRs
+    # do not receive OMNIBUS_PRIVATE_REPOS_TOKEN, so skip rather than fail.
+    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]')
     steps:
     - uses: actions/checkout@v4
       with:
@@ -28,13 +31,20 @@ jobs:
       with:
         working-directory: omnibus
         ruby-version: 3.1.5
-        bundler-cache: true
+    # Not using bundler-cache: the cache would store private gem sources that
+    # other refs, including fork PRs, could restore.
+    - name: bundle install
+      run: bundle install --jobs 4
+      working-directory: omnibus
     - uses: r7kamura/rubocop-problem-matchers-action@v1 # this shows the failures in the PR
     - name: run cookstyle
       run: bundle exec cookstyle cookbooks
       working-directory: omnibus
   chefspec:
     runs-on: ubuntu-24.04
+    # The omnibus submodule and its gems are private. Fork and Dependabot PRs
+    # do not receive OMNIBUS_PRIVATE_REPOS_TOKEN, so skip rather than fail.
+    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]')
     steps:
     - uses: actions/checkout@v4
       with:
@@ -49,7 +59,9 @@ jobs:
         # once we move the -ctl command to its own gemspec this can be changed back to omnibus like above
         working-directory: omnibus/cookbooks/omnibus-supermarket
         ruby-version: 3.1.5
-        bundler-cache: true
+    - name: bundle install
+      run: bundle install --jobs 4
+      working-directory: omnibus/cookbooks/omnibus-supermarket
     - uses: r7kamura/rubocop-problem-matchers-action@v1 # this shows the failures in the PR
     - name: run chefspec
       run: bundle exec rspec
