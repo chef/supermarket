@@ -1,16 +1,17 @@
 # Supermarket Changelog
 <!-- usage documentation: http://expeditor-docs.es.chef.io/configuration/changelog/ -->
-<!-- latest_release 5.3.8 -->
-## [5.3.8](https://github.com/chef/supermarket/tree/5.3.8) (2026-12-14)
+<!-- latest_release 5.3.9 -->
+## [5.3.9](https://github.com/chef/supermarket/tree/5.3.9) (2026-12-21)
 
 #### Merged Pull Requests
-- [CHEF-46356] Fix BlackDuck integration for Supermarket [#3421](https://github.com/chef/supermarket/pull/3421) ([sanjain-progress](https://github.com/sanjain-progress))
+- CHEF-46356: Fix Black Duck Ruby dependency scanning [#3425](https://github.com/chef/supermarket/pull/3425) ([sanjain-progress](https://github.com/sanjain-progress))
 <!-- latest_release -->
 
 <!-- release_rollup since=5.3.7 -->
 ### Changes not yet released to stable
 
 #### Merged Pull Requests
+- CHEF-46356: Fix Black Duck Ruby dependency scanning [#3425](https://github.com/chef/supermarket/pull/3425) ([sanjain-progress](https://github.com/sanjain-progress)) <!-- 5.3.9 -->
 - [CHEF-46356] Fix BlackDuck integration for Supermarket [#3421](https://github.com/chef/supermarket/pull/3421) ([sanjain-progress](https://github.com/sanjain-progress)) <!-- 5.3.8 -->
 <!-- release_rollup -->
 
