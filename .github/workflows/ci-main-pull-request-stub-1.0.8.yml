@@ -168,6 +168,7 @@ jobs:
       blackduck-project-name: ${{ github.event.repository.name }} # BlackDuck project name, typically the repository name
 
       run-bundle-install: true
+      ruby-app-directory: 'src/supermarket'
 
       # udf1: 'default' # user defined flag 1
       # udf2: 'default' # user defined flag 2
