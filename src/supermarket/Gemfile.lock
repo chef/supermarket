@@ -247,7 +247,7 @@ GEM
     crack (1.0.1)
       bigdecimal
       rexml
-    crass (1.0.9)
+    crass (1.0.10)
     cronex (0.15.0)
       tzinfo
       unicode (>= 0.4.4.5)
@@ -600,7 +600,7 @@ GEM
       plist (~> 3.1)
       train-core
       wmi-lite (~> 1.0)
-    omniauth (2.2.0)
+    omniauth (2.4.3)
       hashie (>= 3.5.2)
       logger
       rack (>= 2.2.8)
@@ -802,7 +802,7 @@ GEM
     ruby-progressbar (1.13.0)
     rubyntlm (0.6.8)
       base64
-    rubyzip (3.7.1)
+    rubyzip (3.9.0)
     sass (3.4.25)
     sass-globbing (1.1.5)
       sass (>= 3.1)
@@ -1026,7 +1026,7 @@ DEPENDENCIES
   net-smtp
   nokogiri (~> 1.18.9)
   octokit (~> 4.25)
-  omniauth (~> 2.2.0)
+  omniauth (~> 2.4, >= 2.4.3)
   omniauth-chef-oauth2
   omniauth-github (~> 2.0.0)
   omniauth-oauth2 (~> 1.7.3)
