@@ -5,6 +5,8 @@ source "https://rubygems.org"
 # development dependencies will be added by default to the :development group.
 gemspec
 
+gem "psych", "~> 4.0", require: false # RubyGems 3.3 mixes Psych 5 with Ruby 3.1's standard library during native builds.
+gem "json", ">= 2.19.9" # security floor for json gem
 gem "resolv", ">= 0.3.0" # CVE-2024-26935/CVE-2024-26936 (CHEF-35153) — DNS resolver vuln; min fix 0.3.0
 
 # Declare any dependencies that are still in development here instead of in
@@ -17,11 +19,11 @@ gem "resolv", ">= 0.3.0" # CVE-2024-26935/CVE-2024-26936 (CHEF-35153) — DNS re
 group :development, :test do
   gem "chefstyle"
   gem "pry"
-  gem "rspec-rails", "~> 6.0"
+  gem "rspec-rails", "~> 7.1"
   gem "rubocop-rails", require: false
   gem "sqlite3"
   gem "webmock"
   gem "mixlib-shellout", "~> 3.2"
   gem "mixlib-archive", ">= 0.4", "< 2.0"
-  gem "concurrent-ruby", "= 1.3.4"
+  gem "concurrent-ruby", ">= 1.3.7", "< 2"
 end
