@@ -1,0 +1,4 @@
+[submodule "omnibus"]
+	path = omnibus
+	url = https://github.com/chef/supermarket-omnibus-config.git
+	branch = main
